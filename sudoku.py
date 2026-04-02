@@ -1,4 +1,3 @@
-# Créé par leguludec, le 18/10/2025 en Python 3.7
 from copy import deepcopy
 import time
 
