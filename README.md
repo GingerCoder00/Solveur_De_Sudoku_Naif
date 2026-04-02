@@ -1,4 +1,4 @@
-# 🧩 Sudoku Solver — Résolution par filtrage logique
+# Sudoku Solver — Résolution par filtrage logique
 
 Un solveur de Sudoku en Python utilisant une approche de **filtrage par contraintes** (propagation de contraintes) sur les lignes, colonnes et blocs 3×3, sans backtracking.
 
@@ -105,7 +105,7 @@ Pour chaque itération (1000 fois) :
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 - L'algorithme fonctionne uniquement pour les grilles **résolubles par propagation de contraintes** (grilles dites "faciles" à "moyennes").
 - Les grilles difficiles nécessitant du **backtracking** (tentative/erreur) ne seront pas entièrement résolues par ce solveur.
